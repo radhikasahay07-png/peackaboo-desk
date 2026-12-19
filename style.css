@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 6px 20px 6px 170px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #daa85a;
+    color: #362307;
+    font-family: 'Goudy Bookletter 1911', serif;
+    text-align: center;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
+
+.notebook p {
+    color: green;
+}
+ 
+p {
+    color: hotpink;
+}
+.drawer {
+    display: none;
+}
+* {
+    box-sizing: border-box;
+}
+a {
+    display: block;
+}
+.card {
+    position: relative; /* the pinboard */
+}
+
+.badge {
+    position: absolute; /* the sticker */
+    top: 10px;
+    right: 10px;        /* pinned 10px from the card's top-right corner */
+}
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #362307;
+    color: #eedbb8;
+    border-right: 4px solid #eedbb8;
+    padding: 24px 14px;
+    text-align: left;
+}
+aside h2 {
+    margin: 0 0 12px;
+}
+ 
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: #eedbb8;
+    font-weight: bold;
+    text-decoration: none;
+}
